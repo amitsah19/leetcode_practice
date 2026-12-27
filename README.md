@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/amitsah19/leetcode_practice/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/amitsah19/leetcode_practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/amitsah19/leetcode_practice/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/amitsah19/leetcode_practice/tree/master/0257-binary-tree-paths) |
 | [0686-repeated-string-match](https://github.com/amitsah19/leetcode_practice/tree/master/0686-repeated-string-match) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/amitsah19/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/amitsah19/leetcode_practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/amitsah19/leetcode_practice/tree/master/0200-number-of-islands) |
+| [0257-binary-tree-paths](https://github.com/amitsah19/leetcode_practice/tree/master/0257-binary-tree-paths) |
 | [0938-range-sum-of-bst](https://github.com/amitsah19/leetcode_practice/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/amitsah19/leetcode_practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/amitsah19/leetcode_practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0257-binary-tree-paths](https://github.com/amitsah19/leetcode_practice/tree/master/0257-binary-tree-paths) |
 | [0938-range-sum-of-bst](https://github.com/amitsah19/leetcode_practice/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/amitsah19/leetcode_practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/amitsah19/leetcode_practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0257-binary-tree-paths](https://github.com/amitsah19/leetcode_practice/tree/master/0257-binary-tree-paths) |
 | [0938-range-sum-of-bst](https://github.com/amitsah19/leetcode_practice/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/amitsah19/leetcode_practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/amitsah19/leetcode_practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -453,4 +457,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/amitsah19/leetcode_practice/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/amitsah19/leetcode_practice/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
